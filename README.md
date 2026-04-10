@@ -47,4 +47,4 @@ All data is publicly available and updated annually.
 ## Author
 **Nadim Elkhalil**  
 MSc Economic Behavior and Governance — University of Kassel  
-[LinkedIn](https://linkedin.com/in/nadim-elkhalil)
+[LinkedIn]([https://linkedin.com/in/nadim-elkhalil](https://www.linkedin.com/in/nadim-el-khalil-855b43267?utm_source=share_via&utm_content=profile&utm_medium=member_android))
